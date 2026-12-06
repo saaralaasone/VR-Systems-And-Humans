@@ -1,6 +1,8 @@
 The project for the course
 Bugs in Scale
 
+Possible requirements: com.unity.cloud.gltfast (package in unity) and Blender
+
 The models used:
 Tick:
 "Tick" (https://skfb.ly/pENIP) by Brian Trepanier is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).

@@ -921,14 +921,6 @@
             "icon": null
           },
           {
-            "name": "SphereCollider",
-            "scenes": [
-              "Assets/Samples/Cardboard XR Plugin (DPI Calibration Fork)/1.32.0-dpi.1/Hello Cardboard/Scenes/HelloCardboard.unity"
-            ],
-            "dependencyType": 0,
-            "icon": null
-          },
-          {
             "name": "Required by UIElements Module",
             "scenes": [],
             "dependencyType": 2,

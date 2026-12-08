@@ -20,5 +20,8 @@ Asian giant hornet:
 Black widow:
 "Black Widow Spider" (https://skfb.ly/6vV7J) by GentryHS EAST is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+Monarch Butterfly:
+"Butterfly Monarch" (https://skfb.ly/oQNEP) by kenchoo is licensed under Creative Commons Attribution-NonCommercial (http://creativecommons.org/licenses/by-nc/4.0/).
+
 
 Used https://github.com/epyyny/Cardboard-Calibration-Tool.git for calibration
